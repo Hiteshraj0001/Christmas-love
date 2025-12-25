@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas Sneha ❤️</title>  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #7b0000, #ff4d6d);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 25px;
+      max-width: 800px;
+      padding: 45px 35px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.7rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 25px;
+      font-weight: normal;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      margin-bottom: 20px;
+    }
+
+    .hindi {
+      font-style: italic;
+      opacity: 0.95;
+    }
+
+    .heart {
+      font-size: 2.3rem;
+      animation: beat 1.4s infinite;
+      margin: 20px 0;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 28px;
+      background: #fff;
+      color: #c3002f;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      border: none;
+    }
+
+    .btn:hover {
+      background: #ffe6eb;
+      transform: scale(1.05);
+    }
+
+    .love-text {
+      display: none;
+      margin-top: 25px;
+      font-size: 1.15rem;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .footer {
+      margin-top: 35px;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .snow {
+      position: fixed;
+      top: -10px;
+      color: #fff;
+      user-select: none;
+      animation: fall linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh); }
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .gallery div {
+      background: rgba(255,255,255,0.25);
+      border-radius: 15px;
+      padding: 25px 10px;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+  </style></head>
+<body>  <!-- Background Music -->  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>  <div class="card">
+    <h1>Merry Christmas 🎄</h1>
+    <h2>My Love, Sneha ❤️</h2><p>
+  This Christmas feels extra special because I get to celebrate it with <b>you</b> in my life.
+  From our endless late-night talks to those little moments that only we understand,
+  every memory with you feels like a beautiful gift.
+</p>
+
+<p>
+  What I admire most about you is your kind heart, your smile, and the way you make even
+  ordinary days feel magical. You are my comfort, my happiness, and my favorite thought
+  in every season.
+</p>
+
+<p class="hindi">
+  "Tum meri zindagi ka wo hissa ho, jiske bina har khushi adhoori lagti hai." ❤️
+</p>
+
+<p>
+  As the lights glow and the year comes to an end, my biggest wish is a future where we
+  keep choosing each other — more laughter, more love, and countless Christmases together.
+</p>
+
+<div class="heart">❤️</div>
+
+<button class="btn" onclick="showLove()">Click for a Surprise 💖</button>
+
+<div class="love-text" id="loveText">
+  Sneha, I promise to stand by you in every season, every smile, and every storm.
+  You are my today, my tomorrow, and my always. I love you endlessly 🤍✨
+</div>
+
+<div class="gallery">
+  <div>Our First Memory 📸</div>
+  <div>Our Inside Joke 😄</div>
+  <div>Late Night Talks 🌙</div>
+  <div>Forever Us 💍</div>
+</div>
+
+<div class="footer">
+  Forever Yours — With All My Heart ✨
+</div>
+
+  </div>  <script>
+    // Snowfall Effect
+    const snowCount = 50;
+    for (let i = 0; i < snowCount; i++) {
+      const snow = document.createElement('div');
+      snow.className = 'snow';
+      snow.innerHTML = Math.random() > 0.5 ? '❄' : '❤️';
+      snow.style.left = Math.random() * 100 + 'vw';
+      snow.style.animationDuration = 3 + Math.random() * 6 + 's';
+      snow.style.opacity = Math.random();
+      snow.style.fontSize = Math.random() * 14 + 10 + 'px';
+      document.body.appendChild(snow);
+    }
+
+    function showLove() {
+      document.getElementById('loveText').style.display = 'block';
+    }
+  </script></body>
+</html>
